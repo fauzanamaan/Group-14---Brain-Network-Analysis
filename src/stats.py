@@ -361,7 +361,7 @@ def histogram_permutations(df, mean):
     plt.ylim(top=650)
     plt.tight_layout()  
 
-    plt.savefig('permutation_histogram.png', dpi=300)
+    plt.savefig('../figures/permutation_histogram.png', dpi=300)
 
 def errorbar_plot(mean, upper, lower, upper_corrected, lower_corrected, chance):
 
@@ -380,7 +380,7 @@ def errorbar_plot(mean, upper, lower, upper_corrected, lower_corrected, chance):
     plt.legend()
     plt.tight_layout()
 
-    plt.savefig("Part 1 - CI vs Corrected CI.png", dpi=300)
+    plt.savefig("../figures/Part 1 - CI vs Corrected CI.png", dpi=300)
 
 def errorbar_plot_part3(mean, lower_corrected, upper_corrected, baseline):
 
@@ -400,7 +400,7 @@ def errorbar_plot_part3(mean, lower_corrected, upper_corrected, baseline):
     plt.legend(loc="upper right")
     plt.tight_layout()
 
-    plt.savefig("Part 3 - Interval.png", dpi=300)
+    plt.savefig("../figures/Part 3 - Interval.png", dpi=300)
 
 
 def main():
